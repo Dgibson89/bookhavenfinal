@@ -1,0 +1,227 @@
+/* =========================
+   #2E4057 Inkwell Blue
+   #EE583F Intensity Indigo
+   #F7B3CC Dusty Rose
+   #C7B65E Aged Gold
+   #FFF7EE Parchment White
+   Font color:
+   #131C26 Bookish Black
+========================= */
+
+/* ----- Base ----- */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #FFF7EE;
+  color: #131C26;
+  font-family: Calibri, Arial, sans-serif;
+  font-size: 16px; /* Body */
+  line-height: 1.6;
+}
+
+header, main, footer {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ----- Header ----- */
+header {
+  padding: 16px 0;
+  border-bottom: 4px solid #C7B65E;
+}
+
+header img {
+  display: inline-block;
+  vertical-align: middle;
+  width: 200px;
+}
+
+header h1 {
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 0 0 12px;
+
+  font-family: Arial, sans-serif; 
+  font-size: 30px;                
+  font-weight: bold;
+  color: #2E4057;                  
+}
+
+/* ----- Navigation ----- */
+nav {
+  margin-top: 12px;
+  padding: 10px;
+  background-color: #2E4057;
+  text-align: center;
+}
+
+nav a {
+  color: #FFF7EE;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  margin: 0 10px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ----- Headings ----- */
+h2 {
+  font-family: Arial, sans-serif;
+  font-size: 25px; 
+  font-weight: bold;
+  color: #2E4057;
+  margin-top: 0;
+}
+
+h3 {
+  font-family: Calibri, Arial, sans-serif;
+  font-size: 20px;
+  font-weight: normal;
+  color: #131C26;
+  margin-bottom: 6px;
+}
+
+/* Optional “subtitle” look */
+.subtitle {
+  font-family: Comfortaa, Arial, sans-serif; /* Subtitle */
+  font-size: 15px;
+}
+
+/* Captions */
+figcaption, .caption {
+  font-family: Arial, sans-serif;
+  font-size: 11px; /* Captions */
+  font-weight: bold;
+}
+
+/* ----- Main layout blocks ----- */
+main {
+  padding: 20px 0;
+}
+
+section {
+  padding: 14px;
+  margin: 18px 0;
+  border: 1px solid #C7B65E;
+  background-color: #FFF7EE;
+}
+
+hr {
+  border: none;
+  border-top: 2px solid #C7B65E;
+  margin: 18px 0;
+}
+
+/* ----- Buttons ----- */
+button {
+  font-family: Calibri, Arial, sans-serif;
+  font-size: 16px;
+  font-weight: bold; 
+  padding: 10px 14px;
+  border: 2px solid #2E4057;
+  background-color: #2E4057;
+  color: #FFF7EE;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #EE583F;
+  border-color: #EE583F;
+}
+
+/* ----- Links in main content ----- */
+main a {
+  color: #2E4057;
+  font-weight: bold;
+}
+
+main a:hover {
+  color: #EE583F;
+}
+
+/* ----- Images ----- */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ----- Tables ----- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+caption {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  color: #2E4057;
+  margin-bottom: 8px;
+}
+
+td, th {
+  border: 1px solid #2E4057;
+  padding: 12px;
+  text-align: center;
+  vertical-align: top;
+}
+
+/* ----- Forms ----- */
+label {
+  font-weight: bold;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #2E4057;
+  margin-top: 6px;
+  font-family: Calibri, Arial, sans-serif;
+  font-size: 16px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* ----- Product blocks / testimonials ----- */
+article {
+  border: 1px solid #2E4057;
+  padding: 12px;
+  margin: 14px 0;
+  background-color: #FFF7EE;
+}
+
+.highlight {
+  background-color: #F7B3CC;
+  border-color: #EE583F;
+}
+
+/* ----- Footer ----- */
+footer {
+  padding: 18px 0;
+  margin-top: 20px;
+  border-top: 4px solid #C7B65E;
+}
+
+footer h2 {
+  margin-top: 0;
+}
+
+footer ul {
+  padding-left: 18px;
+}
+
+footer a {
+  color: #2E4057;
+  font-weight: bold;
+}
+
+footer a:hover {
+  color: #EE583F;
+}

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Book Haven Bookstore | Gallery</title>
+</head>
+<body>
+
+  <header>
+    <img src="images/logo.png" alt="Book Haven Bookstore logo" />
+    <h1>Book Haven Bookstore</h1>
+
+    <nav aria-label="Primary">
+      <a href="index.html">Home</a> |
+      <a href="gallery.html">Gallery</a> |
+      <a href="about.html">About Us</a> |
+      <a href="custom.html">Testimonials</a>
+    </nav>
+  </header>
+
+  <hr />
+
+  <main>
+    <h2>Gallery</h2>
+
+    <p>
+      <button type="button" id="view-cart">View Cart</button>
+    </p>
+
+    <section>
+      <h3>Cart Actions</h3>
+      <p>
+        <button type="button" id="clear-cart">Clear Cart</button>
+        <button type="button" id="process-order">Process Order</button>
+      </p>
+
+      <h3>Shopping Cart</h3>
+        <p id="cart-output">Your cart is empty.</p>
+    </section>
+
+    <!-- Product table -->
+    <table>
+      <caption>Book Haven Products</caption>
+
+      <tr>
+        <td>
+          <figure>
+            <img
+              src="images/tote.png"
+              alt="A canvas tote bag with black lettering that says ALL I DO IS READ READ READ"
+            />
+            <figcaption>
+              <strong>Reading Tote Bag</strong><br />
+              A sturdy tote for book lovers.<br />
+              <em>Price:</em> $0.00
+            </figcaption>
+          </figure>
+          <button type="button" class="add-to-cart">Add to Cart</button>
+        </td>
+
+        <td>
+          <figure>
+            <img
+              src="images/book01.png"
+              alt="Sorcerer’s Shadowed Chronicles, a fantasy book"
+            />
+            <figcaption>
+              <strong>Sorcerer’s Shadowed Chronicles</strong><br />
+              Fantasy novel (paperback).<br />
+              <em>Price:</em> $0.00
+            </figcaption>
+          </figure>
+          <button type="button" class="add-to-cart">Add to Cart</button>
+        </td>
+
+        <td>
+          <figure>
+            <img
+              src="images/stickers.png"
+              alt="A set of four Book Haven Bookstore stickers that promote reading"
+            />
+            <figcaption>
+              <strong>Book Haven Sticker Pack</strong><br />
+              Set of reading-themed stickers.<br />
+              <em>Price:</em> $0.00
+            </figcaption>
+          </figure>
+          <button type="button" class="add-to-cart">Add to Cart</button>
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          <figure>
+            <img
+              src="images/magazine01.png"
+              alt="Travel, a magazine for travelers"
+            />
+            <figcaption>
+              <strong>Travel</strong><br />
+              Inspire your inner traveler.<br />
+              <em>Price:</em> $0.00
+            </figcaption>
+          </figure>
+          <button type="button" class="add-to-cart">Add to Cart</button>
+        </td>
+
+        <td>
+          <figure>
+            <img
+              src="images/journal01.png"
+              alt="A notebook with text on the cover that says Book Haven Bookstore"
+            />
+            <figcaption>
+              <strong>Writing Journal</strong><br />
+              Track books, quotes, and notes.<br />
+              <em>Price:</em> $0.00
+            </figcaption>
+          </figure>
+          <button type="button" class="add-to-cart">Add to Cart</button>
+        </td>
+
+        <td>
+          <figure>
+            <img
+              src="images/magazine02.png"
+              alt="Eat., a magazine for foodies"
+            />
+            <figcaption>
+              <strong>Eat.</strong><br />
+              Essential for lovers of food.<br />
+              <em>Price:</em> $0.00
+            </figcaption>
+          </figure>
+          <button type="button" class="add-to-cart">Add to Cart</button>
+        </td>
+      </tr>
+    </table>
+  </main>
+
+  <hr />
+
+  <footer>
+    <section>
+      <h2>Newsletter Signup</h2>
+      <form action="#" method="post">
+        <label for="newsletter-email">Email:</label>
+        <input type="email" id="newsletter-email" name="newsletter-email" required />
+        <button type="submit" id="subscribe-btn">Subscribe</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Follow Us</h2>
+      <ul>
+        <li><a href="#" aria-label="Book Haven on Facebook">Facebook</a></li>
+        <li><a href="#" aria-label="Book Haven on Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="Book Haven on X">X</a></li>
+        <li><a href="#" aria-label="Book Haven on TikTok">TikTok</a></li>
+      </ul>
+    </section>
+
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a> |
+      <a href="gallery.html">Gallery</a> |
+      <a href="about.html">About Us</a> |
+      <a href="custom.html">Testimonials</a>
+    </nav>
+
+    <p>&copy; 2026 Book Haven Bookstore</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Book Haven Bookstore | About Us</title>
+</head>
+<body>
+
+  <header>
+    <img src="images/logo.png" alt="Book Haven Bookstore logo" />
+    <h1>Book Haven Bookstore</h1>
+
+    <nav aria-label="Primary">
+      <a href="index.html">Home</a> |
+      <a href="gallery.html">Gallery</a> |
+      <a href="about.html">About Us</a> |
+      <a href="custom.html">Testimonials</a>
+    </nav>
+  </header>
+
+  <hr />
+
+  <main aria-label="Main content">
+
+    <!-- About Section -->
+    <section>
+      <h2>About Book Haven Bookstore</h2>
+      <p>
+        Book Haven Bookstore is a locally owned business dedicated to promoting a love of reading
+        and lifelong learning. We offer a curated selection of books, magazines, journals, and
+        office supplies for readers of all ages.
+      </p>
+      <p>
+        Our mission is to create a welcoming space where the community can discover new stories,
+        explore ideas, and support independent bookselling.
+      </p>
+    </section>
+
+    <hr />
+
+    <!-- Hours of Operation -->
+    <section>
+      <h2>Hours of Operation</h2>
+      <table>
+        <caption>Store Hours</caption>
+        <tr>
+          <th>Monday – Friday</th>
+          <td>9:00 a.m. – 8:00 p.m.</td>
+        </tr>
+        <tr>
+          <th>Saturday</th>
+          <td>10:00 a.m. – 6:00 p.m.</td>
+        </tr>
+        <tr>
+          <th>Sunday</th>
+          <td>11:00 a.m. – 5:00 p.m.</td>
+        </tr>
+      </table>
+    </section>
+
+    <hr />
+
+    <!-- Feedback / Custom Order Form -->
+    <section>
+      <h2>Feedback & Custom Orders</h2>
+      <p>
+        Use the form below to send feedback, ask questions, or request custom book orders.
+      </p>
+
+      <form action="#" method="post">
+        <p>
+          <label for="name">Name:</label><br />
+          <input type="text" id="name" name="name" required />
+        </p>
+
+        <p>
+          <label for="email">Email:</label><br />
+          <input type="email" id="email" name="email" required />
+        </p>
+
+        <p>
+          <label for="phone">Phone (optional):</label><br />
+          <input type="tel" id="phone" name="phone" />
+        </p>
+
+        <p>
+          <label for="message">Message:</label><br />
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </p>
+
+        <p>
+          <button type="submit" id="contact-submit">Submit</button>
+          <button type="reset" id="contact-clear">Clear</button>
+        </p>
+      </form>
+    </section>
+
+  </main>
+
+  <hr />
+
+  <footer>
+    <section>
+      <h2>Newsletter Signup</h2>
+      <form action="#" method="post">
+        <label for="newsletter-email">Email:</label>
+        <input type="email" id="newsletter-email" name="newsletter-email" required />
+        <button type="submit" id="subscribe-btn">Subscribe</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Follow Us</h2>
+      <ul>
+        <li><a href="#" aria-label="Book Haven on Facebook">Facebook</a></li>
+        <li><a href="#" aria-label="Book Haven on Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="Book Haven on X">X</a></li>
+        <li><a href="#" aria-label="Book Haven on TikTok">TikTok</a></li>
+      </ul>
+    </section>
+
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a> |
+      <a href="gallery.html">Gallery</a> |
+      <a href="about.html">About Us</a> |
+      <a href="custom.html">Testimonials</a>
+    </nav>
+
+    <p>&copy; 2026 Book Haven Bookstore</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
